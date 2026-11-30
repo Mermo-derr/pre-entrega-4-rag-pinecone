@@ -1,0 +1,22 @@
+[
+  {
+    "pregunta": "¿Qué librería recomienda FastAPI para hashear las contraseñas antes de guardarlas y cómo verifico la contraseña al iniciar sesión?",
+    "documento_id_esperado": "security-oauth2-jwt.md"
+  },
+  {
+    "pregunta": "Mi frontend corre en otro dominio y el navegador bloquea las peticiones a la API. ¿Cómo configuro allow_origins?",
+    "documento_id_esperado": "cors.md"
+  },
+  {
+    "pregunta": "¿Cómo ejecuto una operación después de devolver la respuesta, por ejemplo enviar un email de notificación sin que el cliente espere?",
+    "documento_id_esperado": "background-tasks.md"
+  },
+  {
+    "pregunta": "¿Cómo uso TestClient con pytest para probar mis endpoints?",
+    "documento_id_esperado": "testing.md"
+  },
+  {
+    "pregunta": "¿Cómo exijo que el item_id del path sea un número mayor o igual que 1 usando ge?",
+    "documento_id_esperado": "path-params-numeric-validations.md"
+  }
+]
